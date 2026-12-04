@@ -1,0 +1,17 @@
+.godot/
+.import/
+export_presets.cfg
+build/
+dist/
+*.pck
+*.apk
+*.exe
+*.log
+*.tmp
+.env*
+*.keystore
+*.p12
+*.key
+*.pem
+.DS_Store
+Thumbs.db

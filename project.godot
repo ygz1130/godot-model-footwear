@@ -1,0 +1,19 @@
+config_version=5
+
+[application]
+config/name="低开销模型穿脱鞋袜系统"
+run/main_scene="res://demo/main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.13, 0.17, 0.20, 1)
+
+[physics]
+3d/physics_engine="GodotPhysics3D"
